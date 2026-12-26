@@ -2,6 +2,11 @@
 
 A Retrieval-Augmented Generation (RAG) chatbot that answers questions about Tips Hindawi University (THU) using one PDF as its only source. It has a Streamlit interface with a chat page and an admin dashboard.
 
+# Name: Mostafa Mahmoud Saleh 
+# E-Mail: mostafa373rr2@gmail.com 
+# ID: 437
+
+
 ## Goal and scope
 
 This is a task project for building and **evaluating** a RAG pipeline, not a production system. The focus is on seeing the results and comparing them, for example retrieval order before and after re-ranking.
