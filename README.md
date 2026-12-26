@@ -49,7 +49,7 @@ Answering:  question -> rewrite (follow-ups only) -> FAISS top 8
 | Framework | LangChain |
 | Chunking | Word-based, 80 words per chunk, 20 words overlap |
 | Embeddings | `sentence-transformers/all-MiniLM-L6-v2` (384 dimensions, normalized) |
-| Vector store | FAISS |
+| VectorDB | FAISS |
 | Re-ranker | `cross-encoder/ms-marco-MiniLM-L-6-v2` |
 | LLM | `openai/gpt-oss-120b` through the Groq API, temperature 0 |
 
