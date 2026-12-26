@@ -162,4 +162,4 @@ else:
 
 Open the printed link. It works only while the notebook session is running. Download the database first if you want to keep the chats.
 
-> **Note:** the Kaggle link is public and the admin dashboard has no login, so share it carefully.
+
